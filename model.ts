@@ -25,3 +25,5 @@ export function filterByStatus(tasks: Task[], status: TaskStatus): Task[] {
 export function deleteTask(tasks: Task[], id: number): Task[] {
   return tasks.filter(task => task.id !== id);
 }
+//Hi everyone  i am Rohit//
+//hi i am from manglore //
